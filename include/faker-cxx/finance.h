@@ -222,6 +222,17 @@ FAKER_CXX_EXPORT std::string litecoinAddress();
 FAKER_CXX_EXPORT std::string ethereumAddress();
 
 /**
+ * @brief Generates a random nano (XNO) address.
+ *
+ * @returns Nano address.
+ *
+ * @code
+ * faker::finance::nanoAddress() // "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"
+ * @endcode
+ */
+FAKER_CXX_EXPORT std::string nanoAddress();
+
+/**
  * @brief Generates a random expiration date.
  *
  * @returns std::string date.
