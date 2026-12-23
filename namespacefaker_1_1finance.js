@@ -23,6 +23,7 @@ var namespacefaker_1_1finance =
     [ "ethereumAddress", "namespacefaker_1_1finance.html#a30c18f090dc95e47a21846f694edc74d", null ],
     [ "iban", "namespacefaker_1_1finance.html#ae3351de3f04f65860e64d2defe3c4ed3", null ],
     [ "litecoinAddress", "namespacefaker_1_1finance.html#a89147ba29c55835df80b6bfbb31057b0", null ],
+    [ "nanoAddress", "namespacefaker_1_1finance.html#a17356bafc5ec022c11aa6f9907909eb7", null ],
     [ "pin", "namespacefaker_1_1finance.html#a1a601801599811853376fccc3bd75831", null ],
     [ "routingNumber", "namespacefaker_1_1finance.html#acdba5149d4f18e5b05c3ea88de3f5c09", null ]
 ];

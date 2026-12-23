@@ -1,5 +1,7 @@
 var NAVTREEINDEX5 =
 {
+"phone_8h.html#af67e35b39f2987b4ed513541c7425a0aa458e4cbc78201c1aec5fc53a31c59378":[3,0,0,0,30,0,184],
+"phone_8h.html#af67e35b39f2987b4ed513541c7425a0aa45b1cb9a558807139085c645d2f47f07":[3,0,0,0,30,0,80],
 "phone_8h.html#af67e35b39f2987b4ed513541c7425a0aa46096bb96824852d15ce4fa5ba4bf58e":[3,0,0,0,30,0,154],
 "phone_8h.html#af67e35b39f2987b4ed513541c7425a0aa4647d00cf81f8fb0ab80f753320d0fc9":[3,0,0,0,30,0,95],
 "phone_8h.html#af67e35b39f2987b4ed513541c7425a0aa4893b64051cf425047ddd8606dae25f4":[3,0,0,0,30,0,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX5 =
 "structfaker_1_1airline_1_1Range.html#aaaca686ff84a48a6930fb6538838c7fb":[0,0,0,0,3,1],
 "structfaker_1_1airline_1_1Range.html#aaaca686ff84a48a6930fb6538838c7fb":[2,0,0,0,3,1],
 "structfaker_1_1airline_1_1Range.html#aaff463a65c2f97c0099cb13250ef3541":[0,0,0,0,3,0],
-"structfaker_1_1airline_1_1Range.html#aaff463a65c2f97c0099cb13250ef3541":[2,0,0,0,3,0],
-"structfaker_1_1finance_1_1Currency.html":[0,0,0,14,0],
-"structfaker_1_1finance_1_1Currency.html":[2,0,0,1,0]
+"structfaker_1_1airline_1_1Range.html#aaff463a65c2f97c0099cb13250ef3541":[2,0,0,0,3,0]
 };

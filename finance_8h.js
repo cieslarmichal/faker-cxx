@@ -23,6 +23,7 @@ var finance_8h =
     [ "ethereumAddress", "finance_8h.html#a30c18f090dc95e47a21846f694edc74d", null ],
     [ "iban", "finance_8h.html#ae3351de3f04f65860e64d2defe3c4ed3", null ],
     [ "litecoinAddress", "finance_8h.html#a89147ba29c55835df80b6bfbb31057b0", null ],
+    [ "nanoAddress", "finance_8h.html#a17356bafc5ec022c11aa6f9907909eb7", null ],
     [ "pin", "finance_8h.html#a1a601801599811853376fccc3bd75831", null ],
     [ "routingNumber", "finance_8h.html#acdba5149d4f18e5b05c3ea88de3f5c09", null ]
 ];

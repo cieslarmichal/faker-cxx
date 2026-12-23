@@ -1,5 +1,7 @@
 var NAVTREEINDEX6 =
 {
+"structfaker_1_1finance_1_1Currency.html":[0,0,0,14,0],
+"structfaker_1_1finance_1_1Currency.html":[2,0,0,1,0],
 "structfaker_1_1finance_1_1Currency.html#a2d88c5a571ef34887e42bf26bdc047a8":[0,0,0,14,0,1],
 "structfaker_1_1finance_1_1Currency.html#a2d88c5a571ef34887e42bf26bdc047a8":[2,0,0,1,0,1],
 "structfaker_1_1finance_1_1Currency.html#a5c6602aa5997f25c11761d793e01be40":[0,0,0,14,0,0],

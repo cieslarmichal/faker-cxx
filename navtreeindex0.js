@@ -196,7 +196,8 @@ var NAVTREEINDEX0 =
 "finance_8h.html":[3,0,0,0,15],
 "finance_8h.html#a05481e72083261ce62113644ddb6038f":[3,0,0,0,15,11],
 "finance_8h.html#a0ba2562d81c93595b2af0dcfc109fc84":[3,0,0,0,15,7],
-"finance_8h.html#a1a601801599811853376fccc3bd75831":[3,0,0,0,15,18],
+"finance_8h.html#a17356bafc5ec022c11aa6f9907909eb7":[3,0,0,0,15,18],
+"finance_8h.html#a1a601801599811853376fccc3bd75831":[3,0,0,0,15,19],
 "finance_8h.html#a30c18f090dc95e47a21846f694edc74d":[3,0,0,0,15,15],
 "finance_8h.html#a40a056ed4d0e288c75a68bf54cd526e5":[3,0,0,0,15,9],
 "finance_8h.html#a45a740f60cfb1788f79f08110dba3c3c":[3,0,0,0,15,4],
@@ -214,7 +215,7 @@ var NAVTREEINDEX0 =
 "finance_8h.html#aa583be46abeaac908c81656813251bfaad5926562cceb8fa8a6540e470f1df930":[3,0,0,0,15,1,0],
 "finance_8h.html#ab5e2e3ab4e301fed661d9f588600a717":[3,0,0,0,15,6],
 "finance_8h.html#acb6673644b599d3285f8582b23d74af9":[3,0,0,0,15,3],
-"finance_8h.html#acdba5149d4f18e5b05c3ea88de3f5c09":[3,0,0,0,15,19],
+"finance_8h.html#acdba5149d4f18e5b05c3ea88de3f5c09":[3,0,0,0,15,20],
 "finance_8h.html#ae3351de3f04f65860e64d2defe3c4ed3":[3,0,0,0,15,16],
 "finance_8h.html#afa74fcebfd397842d3beb0b18620ec39":[3,0,0,0,15,14],
 "finance_8h_source.html":[3,0,0,0,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "git_8h.html#a53ab2cb20db6f702dc7ce79c2191fdb6":[3,0,0,0,18,2],
 "git_8h.html#a9f76b8769b69206736029c44d92a5b4e":[3,0,0,0,18,4],
 "git_8h.html#aa2e2ae5d68f8df30fbc31156c54f9778":[3,0,0,0,18,3],
-"git_8h.html#ac2ddb80416fc5a0b517fd9d2920ad600":[3,0,0,0,18,1],
-"git_8h.html#ac2ddb80416fc5a0b517fd9d2920ad600a69b2d00d9e6a206240d1e577693b3830":[3,0,0,0,18,1,1]
+"git_8h.html#ac2ddb80416fc5a0b517fd9d2920ad600":[3,0,0,0,18,1]
 };

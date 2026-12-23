@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"namespacefaker_1_1datatype.html#a6e8fea28b1cf18124cb1c854496b35c2":[0,0,0,10,0],
 "namespacefaker_1_1date.html":[0,0,0,11],
 "namespacefaker_1_1date.html#a0a1ec9647c68eb08f4f47d162a424c5a":[0,0,0,11,0],
 "namespacefaker_1_1date.html#a0a1ec9647c68eb08f4f47d162a424c5aa5b512ee8a59deb284ad0a6a035ba10b1":[0,0,0,11,0,0],
@@ -42,7 +43,8 @@ var NAVTREEINDEX2 =
 "namespacefaker_1_1finance.html":[0,0,0,14],
 "namespacefaker_1_1finance.html#a05481e72083261ce62113644ddb6038f":[0,0,0,14,11],
 "namespacefaker_1_1finance.html#a0ba2562d81c93595b2af0dcfc109fc84":[0,0,0,14,7],
-"namespacefaker_1_1finance.html#a1a601801599811853376fccc3bd75831":[0,0,0,14,18],
+"namespacefaker_1_1finance.html#a17356bafc5ec022c11aa6f9907909eb7":[0,0,0,14,18],
+"namespacefaker_1_1finance.html#a1a601801599811853376fccc3bd75831":[0,0,0,14,19],
 "namespacefaker_1_1finance.html#a30c18f090dc95e47a21846f694edc74d":[0,0,0,14,15],
 "namespacefaker_1_1finance.html#a40a056ed4d0e288c75a68bf54cd526e5":[0,0,0,14,9],
 "namespacefaker_1_1finance.html#a45a740f60cfb1788f79f08110dba3c3c":[0,0,0,14,4],
@@ -60,7 +62,7 @@ var NAVTREEINDEX2 =
 "namespacefaker_1_1finance.html#aa583be46abeaac908c81656813251bfaad5926562cceb8fa8a6540e470f1df930":[0,0,0,14,1,0],
 "namespacefaker_1_1finance.html#ab5e2e3ab4e301fed661d9f588600a717":[0,0,0,14,6],
 "namespacefaker_1_1finance.html#acb6673644b599d3285f8582b23d74af9":[0,0,0,14,3],
-"namespacefaker_1_1finance.html#acdba5149d4f18e5b05c3ea88de3f5c09":[0,0,0,14,19],
+"namespacefaker_1_1finance.html#acdba5149d4f18e5b05c3ea88de3f5c09":[0,0,0,14,20],
 "namespacefaker_1_1finance.html#ae3351de3f04f65860e64d2defe3c4ed3":[0,0,0,14,16],
 "namespacefaker_1_1finance.html#afa74fcebfd397842d3beb0b18620ec39":[0,0,0,14,14],
 "namespacefaker_1_1food.html":[0,0,0,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX2 =
 "namespacefaker_1_1phone.html#a4428423b163c879f3b829e22dd9599e9":[0,0,0,28,8],
 "namespacefaker_1_1phone.html#a610e92717aef3b4c7ae68d3982248807":[0,0,0,28,3],
 "namespacefaker_1_1phone.html#a6c9fc68316c71b3fed6bbb2e8196114d":[0,0,0,28,4],
-"namespacefaker_1_1phone.html#a7c35641ad697cec3d712343bea60e2ce":[0,0,0,28,7],
-"namespacefaker_1_1phone.html#a9f75c5ff84cca943b1dad4fd8ac9c37d":[0,0,0,28,5],
-"namespacefaker_1_1phone.html#a9f9b60f2044a35d1894d8e0d7a5646cf":[0,0,0,28,6]
+"namespacefaker_1_1phone.html#a7c35641ad697cec3d712343bea60e2ce":[0,0,0,28,7]
 };

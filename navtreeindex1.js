@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"git_8h.html#ac2ddb80416fc5a0b517fd9d2920ad600a69b2d00d9e6a206240d1e577693b3830":[3,0,0,0,18,1,1],
 "git_8h.html#ac2ddb80416fc5a0b517fd9d2920ad600ab162deffe9bd54c097c31fa349290397":[3,0,0,0,18,1,0],
 "git_8h_source.html":[3,0,0,0,18],
 "hacker_8h.html":[3,0,0,0,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "namespacefaker_1_1database.html#ac0c09a15dcf68e481cbeed982afec8e8":[0,0,0,9,1],
 "namespacefaker_1_1database.html#ae1ebadd76d9acf879550afa079a7d85e":[0,0,0,9,0],
 "namespacefaker_1_1datatype.html":[0,0,0,10],
-"namespacefaker_1_1datatype.html#a3f0613615165573f77dba5349bb00241":[0,0,0,10,1],
-"namespacefaker_1_1datatype.html#a6e8fea28b1cf18124cb1c854496b35c2":[0,0,0,10,0]
+"namespacefaker_1_1datatype.html#a3f0613615165573f77dba5349bb00241":[0,0,0,10,1]
 };
