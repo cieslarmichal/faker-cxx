@@ -357,6 +357,19 @@ TEST_F(FinanceTest, shouldGenerateEthereumAddress)
                             { return number::hexLowerCharacters.find(hexNumberCharacter) != std::string::npos; }));
 }
 
+TEST_F(FinanceTest, shouldGenerateNanoAddress)
+{
+    const auto generatedNanoAddress = nanoAddress();
+
+    const std::string supportedNanoAddressCharacters = "13456789abcdefghijkmnopqrstuwxyz";
+
+    ASSERT_EQ(generatedNanoAddress.size(), 65);
+    ASSERT_TRUE(generatedNanoAddress.starts_with("nano_1") || generatedNanoAddress.starts_with("nano_3"));
+    ASSERT_TRUE(std::ranges::all_of(
+        generatedNanoAddress.substr(5), [&supportedNanoAddressCharacters](char dataCharacter)
+        { return supportedNanoAddressCharacters.find(dataCharacter) != std::string::npos; }));
+}
+
 TEST_F(FinanceTest, shouldGenerateExpirationDate)
 {
     const auto expirationDate = creditCardExpirationDate();

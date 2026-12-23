@@ -158,6 +158,18 @@ std::string ethereumAddress()
     return number::hexadecimal(40, HexCasing::Lower);
 }
 
+std::string nanoAddress()
+{
+    // Nano (XNO) addresses are "nano_" followed by 60 characters of Nano's base32 alphabet (no 0, 2, l or v):
+    // 52 for the 256-bit public key, padded with 4 zero bits (so the first one is always 1 or 3),
+    // then 8 for the checksum.
+    auto address = helper::randomElement(std::vector<std::string>{"nano_1", "nano_3"});
+
+    address += string::fromCharacters("13456789abcdefghijkmnopqrstuwxyz", 59);
+
+    return address;
+}
+
 std::string creditCardExpirationDate()
 {
     const auto expirationDate = faker::date::futureDate(3);

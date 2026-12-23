@@ -427,6 +427,7 @@ faker::finance::creditCardCvv()          // "123"
 faker::finance::bitcoinAddress()         // "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"
 faker::finance::litecoinAddress()        // "LU2q3eNKx6rmFGp3uCX8EwvY7qhxBn2pLf"
 faker::finance::ethereumAddress()        // "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb"
+faker::finance::nanoAddress()            // "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"
 faker::finance::creditCardExpirationDate() // "03/25"
 faker::finance::creditCardType()         // "Visa"
 ```
